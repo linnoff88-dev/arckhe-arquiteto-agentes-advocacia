@@ -1,18 +1,7 @@
-ï»¿# Agentes no EscritêÂ³rio de Advocacia êÂ· Caderno
+[![arckhe-arquiteto-agentes-advocacia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-advocacia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Agentes no Escritório de Advocacia · Caderno
 
+Caderno de profissão (formato v5, 3 aulas) do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-advocacia/pffia/): um processo do escritório ou do jurídico interno especificado com agentes de IA, sigilo profissional como restrição, prazo sempre chamando humano e nada assinado nem protocolado por máquina. Usa o [Kit do Arquiteto de Agentes](https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-advocacia/kit-arquiteto-agentes/) com o preset de advocacia.
 
-Caderno de profissêÂ£o (formato v5, 3 aulas) do curso [Arquiteto de Trabalho com IA](https://linnoff88-dev.github.io/ um processo do escritêÂ³rio ou do jurêÂ­dico interno especificado com agentes de IA, sigilo profissional como restriêÂ§êÂ£o, prazo sempre chamando humano e nada assinado nem protocolado por mêÂ¡quina. Usa o [Kit do Arquiteto de Agentes](https://linnoff88-dev.github.io/ com o preset de advocacia.
-
-Publicado em https://linnoff88-dev.github.io/
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Publicado em https://linnoff88-dev.github.io/arckhe-arquiteto-agentes-advocacia/
